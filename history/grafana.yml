@@ -1,7 +1,7 @@
 url: https://grafana.potatoenergy.ru/api/health
 status: up
 code: 200
-responseTime: 1191
-lastUpdated: 2026-12-05T04:06:31.396Z
+responseTime: 1103
+lastUpdated: 2026-12-06T03:43:09.461Z
 startTime: 2025-08-11T06:54:38.478Z
 generator: Upptime <https://github.com/upptime/upptime>
