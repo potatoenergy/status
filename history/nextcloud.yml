@@ -1,7 +1,7 @@
 url: https://cloud.potatoenergy.ru/login
-status: down
-code: 502
-responseTime: 848
-lastUpdated: 2026-12-10T11:07:23.348Z
+status: up
+code: 200
+responseTime: 4792
+lastUpdated: 2026-12-10T23:58:54.828Z
 startTime: 2025-08-11T06:30:14.853Z
 generator: Upptime <https://github.com/upptime/upptime>
